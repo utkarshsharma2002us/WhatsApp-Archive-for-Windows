@@ -2,6 +2,8 @@
 
 A local PostgreSQL archive for WhatsApp chat exports. It imports Android WhatsApp `.txt` exports, copies accompanying media files, and periodically rescans the inbox. The dashboard is available only on localhost.
 
+https://www.youtube.com/watch?v=h-frEgmsp38
+
 ## Important limitation
 
 This does **not** connect to or continuously mirror a personal WhatsApp account. WhatsApp does not provide an official general-purpose API for reading all personal-account chats or receiving every future message. The periodic worker automatically imports files you place in `inbox`; you must export chats from WhatsApp when you want to add newer history. The official WhatsApp Business Platform is a separate product and is not a drop-in personal-chat backup API.
